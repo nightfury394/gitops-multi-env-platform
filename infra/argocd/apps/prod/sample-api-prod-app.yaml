@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: sample-api-prod
+  namespace: argocd
+spec:
+  project: prod
+  source:
+    repoURL: 'https://github.com/your-repo/gitops-multi-env-platform.git' # Change this to your repo URL
+    path: apps/sample-api/overlays/prod
+    targetRevision: HEAD
+  destination:
+    server: 'https://kubernetes.default.svc'
+    namespace: prod
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+    - CreateNamespace=true
