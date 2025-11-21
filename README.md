@@ -2,10 +2,6 @@
 
 This repository demonstrates a modern GitOps workflow for managing applications across multiple environments (`dev` and `prod`) using Argo CD and Kustomize. It is designed to be a production-inspired setup that an SRE or DevOps engineer would use to manage Kubernetes application configurations.
 
-## What is GitOps?
-
-GitOps is a way of implementing Continuous Delivery for cloud-native applications. It works by using Git as a single source of truth for declarative infrastructure and applications. With GitOps, the desired state of your system is stored in Git, and an automated process ensures that the production environment matches the state specified in the repository.
-
 ## What this Repository Demonstrates
 
 *   **Multi-Environment Management**: The same application (`sample-api`) is deployed to both `dev` and `prod` environments with different configurations.
