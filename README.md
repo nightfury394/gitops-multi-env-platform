@@ -32,3 +32,4 @@ The `dev` and `prod` environments are defined as Kustomize overlays in the `apps
 4.  The `sample-api-{dev,prod}-app.yaml` files in `infra/argocd/apps` tell Argo CD where to find the Kustomize configurations for each application.
 
 This setup provides a powerful and automated way to manage application deployments, with Git as the single source of truth.
+<img width="7720" height="4620" alt="obraz" src="https://github.com/user-attachments/assets/18f179e6-d855-49ad-b311-2e9fbfded63e" />
